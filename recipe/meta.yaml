@@ -1,4 +1,4 @@
-{% set version = "2.2.1" %}
+{% set version = "2.3.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/UCSCXenaShiny_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/UCSCXenaShiny/UCSCXenaShiny_{{ version }}.tar.gz
-  sha256: 377c0f3ff0444b68ecb2db65f3d71f18516a53e586c2c2f16efbb2283abca597
+  sha256: 21a2b684ca21436e2061e9377ed94cb0c7a03c20b9a07c324aff4e872c929743
 
 build:
   number: 0
